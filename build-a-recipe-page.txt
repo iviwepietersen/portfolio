@@ -1,0 +1,32 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+  <meta charset="UTF-8">
+  <title>Yogurt Cheescake</title>
+</head>
+<body>
+  <h1>Yogurt Cheesecake</h1>
+  <p>Yogurt cheesecake recipe</p>
+  <h2>Ingredients</h2>
+  <ul>
+    <li>yogurt</li>
+    <li>condensed milk</li>
+    <li>biscuits</li>
+    <li>margarine</li>
+  </ul>
+  <h2>Instructions</h2>
+  <ol>
+    <li>Crush the biscuits, add melted margarine, and mix together.</li>
+    <li>Lay the biscuit mixture in a microwave proof dish.</li>
+    <li>In a separate bowl, mix together the yogurt and the condensed milk.</li>
+    <li>Add the batter on top of the layered biscuit mixture.</li>
+    <li>Heat in the microwave for 5 minutes.</li>
+  </ol>
+  <img src="https://cdn.freecodecamp.org/curriculum/labs/recipe.jpg" alt="A yohurt cheesecake slice">
+</body>
+</html>
+
+** end of index.html **
+

@@ -1,0 +1,46 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Travel Agency Page</title>
+    <meta
+      name="description"
+      content="Travel Agency offers affordable packages, flights, tours, and holiday deals worldwide"
+    />
+  </head>
+  <body>
+    <h1>Travel Agency Destinations</h1>
+    <p>These are the available travelling opportunities</p>
+    <h2>Packages</h2>
+    <p>Below will be the introduction of the various packages
+    <ul>
+      <li><a href="https://www.freecodecamp.org/learn" target="_blank">Group Travels</a></li>
+      <li><a href="https://www.freecodecamp.org/learn" target="_blank">Private Tours</a></li>
+    </ul>
+    <h2>Top Itineraries</h2>
+    <figure>
+      <a href="https://www.freecodecamp.org/learn" target="_blank">
+        <img src="https://cdn.freecodecamp.org/curriculum/labs/colosseo.jpg" alt="colosseo">
+      </a>
+        <figcaption>The colosseo</figcaption> 
+    </figure>
+    <figure>   
+      <a href="https://www.freecodecamp.org/learn" target="_blank">
+       <img src="https://cdn.freecodecamp.org/curriculum/labs/alps.jpg" alt="alps"> 
+      </a>
+       <figcaption>The alps</figcaption>
+    </figure>
+    <figure>
+      <a href="https://www.freecodecamp.org/learn" target="_blank">
+       <img src="https://cdn.freecodecamp.org/curriculum/labs/sea.jpg" alt="sea">
+      </a>
+      <figcaption>The sea</figcaption>
+    </figure>
+  </body>
+</html>
+
+
+** end of index.html **
+

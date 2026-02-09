@@ -1,0 +1,51 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page</title>
+</head>
+
+<body>
+    <main>
+        <h1>Cake</h1>
+        <p>How to bake a cake</p>
+        <section>
+            <h2>Ingredients</h2>
+            <p>Ingredients of a carrot cake</p>
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/ingredients-of-a-carrot-cake/"
+                title="video one-youtube example">
+            </iframe>
+        </section>
+        <section>
+            <h2>Preparation</h2>
+            <p>How to prepare the carrot cake</p>
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/how-to-prepare-a-carrot-cake"
+                title="video two-youtube example">
+            </iframe>
+        </section>
+        <section>
+            <h2>Final product</h2>
+            <p>How the final product of the carrot cake will look like</p>
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/final-look-of-a-carrot-cake"
+                title="video three-youtube example">
+            </iframe>
+        </section>
+    </main>
+</body>
+
+</html>
+
+** end of index.html **
+
